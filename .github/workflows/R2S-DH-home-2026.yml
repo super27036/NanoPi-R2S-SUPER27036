@@ -206,10 +206,10 @@ jobs:
         rm -rf config.buildinfo
         rm -rf packages-server.zip
         # Only process SquashFS firmware (仅处理 SquashFS 固件)
-        mv openwrt-rockchip-armv8-friendlyarm_nanopi-r2s-squashfs-sysupgrade.img.gz DH-home-2025-r2s-squashfs-$(date +"%Y%m%d").img.gz
+        mv openwrt-rockchip-armv8-friendlyarm_nanopi-r2s-squashfs-sysupgrade.img.gz DH-home-2026-r2s-squashfs-$(date +"%Y%m%d").img.gz
         popd
         make checksum
-        mv bin/targets/rockchip/armv8/sha256sums bin/targets/rockchip/armv8/DH-home-2025-sha256sums
+        mv bin/targets/rockchip/armv8/sha256sums bin/targets/rockchip/armv8/DH-home-2026-sha256sums
         echo "GENERATE_STATUS=success" >> $GITHUB_OUTPUT
  
     - name: Generate release tag (生成发布标签)
